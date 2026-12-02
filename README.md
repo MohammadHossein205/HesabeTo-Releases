@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/MohammadHossein205/HesabeTo-Releases/releases/latest">
-    <img src="https://img.shields.io/badge/دانلود%20آخرین%20نسخه-00C2A8?style=for-the-badge&logo=android&logoColor=white" alt="Download HesabeTo"/>
+    <img src="https://img.shields.io/badge/Download-Latest%20Release-00C2A8?style=for-the-badge&logo=android&logoColor=white" alt="Download HesabeTo"/>
   </a>
 </p>
 
